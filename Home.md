@@ -29,13 +29,3 @@ Act as that sprints khanban board will contain each component of the sprint to b
     * Send a request to patients to share their data
     * Can attach a bounty to the data request eg x amount of fake internet money per 1000
     * After Request is received by patient the bounty is paid into their account 
-
-***
-
-## Project Questions Week 1
-* If the data is being stored off chain and we require extra off chain infrastructure who are we serving?
-* Wearable Integration if we have no access to the data we simply don't have access to the data
-    * Manual data entry? Because automating the process is a different project with a completely different set of skills 
-* Using cryptocurrency for monetisation why can't we use real money with a reliable value?
-* What is the benefit of Continuous Access if the data is being used by researchers? 
-* Access Control Policy if data consumers want access to data the request or are we making a system where you can set up automatic selling for certain data fields?
