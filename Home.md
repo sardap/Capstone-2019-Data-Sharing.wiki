@@ -1,7 +1,5 @@
 # Welcome to the Capstone-2019-Data-Sharing wiki!
 
-***
-
 ## Processes
 Two category of kahban boards
 
@@ -10,8 +8,6 @@ Used as an overarching kahban board which will contain which sections of the pro
 
 ### Sprint Projects 
 Act as that sprints khanban board will contain each component of the sprint to be completed. Includes the review process.
-
-***
 
 ## Planning 
 
