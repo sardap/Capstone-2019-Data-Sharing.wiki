@@ -3,6 +3,12 @@
 ## Week 1
 
 ### Client
+
+#### Achievement Questions
+* Github Repo
+* Drive Folder
+
+#### Project Quesitons
 * KWC What does it mean?
 * Wearable Integration if we have no access to the data we simply don't have access to the data
     * Manual data entry? Because automating the process is a different project with a completely different set of skills 
