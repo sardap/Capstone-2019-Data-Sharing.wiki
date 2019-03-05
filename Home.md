@@ -3,7 +3,7 @@
 ## Processes
 Two category of kahban boards
 
-### [Spirke Planning Project](https://github.com/sardap/Capstone-2019-Data-Sharing/projects/2)
+### [Spike Planning Project](https://github.com/sardap/Capstone-2019-Data-Sharing/projects/2)
 Used as an overarching kahban board which will contain which sections of the project we still need to create spike reports for. (replacement for the Trello board)
 
 ### Sprint Projects 
