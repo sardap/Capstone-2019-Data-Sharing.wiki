@@ -34,5 +34,7 @@ Data is stored on any cloud platform at the desertion of the data subject with a
 Data Subjects when uploading their info could have a choice on which matchmakers they wish to make their data searchable. Where Researchers can then query these matchmakers for catagories of data Eg: Male, Heartrate. After paying a fee the matchmaker will process the request pay all into all the contracts and combine the data then return it.
 
 
-### Standup
-* 
+### Standup 
+* Time Sheet section
+* Github pushing processes
+
