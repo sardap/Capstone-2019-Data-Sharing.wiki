@@ -24,5 +24,15 @@
 * Average Ethereum transactions time was 12 secs now it's 19 secs With a all time high of 30 secs
 * There isn't really a compelling reason to not just use an oracle in our case on the private chain
 
+#### Blockchain data Entry
+Data is stored on any cloud platform at the desertion of the data subject with an associated entry on the private blockchain. With the following fields.
+* Data Location: Where to find the data.
+* Hash of data.
+* Verification Signature: Some kind of Signature to ensure it's validity.
+* Data Category: Used for the data matchmaking.
+
+Data Subjects when uploading their info could have a choice on which matchmakers they wish to make their data searchable. Where Researchers can then query these matchmakers for catagories of data Eg: Male, Heartrate. After paying a fee the matchmaker will process the request pay all into all the contracts and combine the data then return it.
+
+
 ### Standup
 * 
