@@ -9,3 +9,12 @@ Used as an overarching kahban board which will contain which sections of the pro
 ### Sprint Projects 
 Act as that sprints khanban board will contain each component of the sprint to be completed. Includes the review process.
 
+### Making a feature
+1. Make a new branch from development Make sure you working on development branch Example: git checkout -b "new_feature"
+2. Write your code 
+3. Commit your changes ensure you use "Fixes #ISSUE_NUMBER" in your commit message to make it auto close the issue once your feature branch is merged into the dev branch
+4. Once your feature is done create a pull request from your branch into the dev branch.
+5. on the project board for the sprint you should see the pull request in the needs review section.
+6. Wait or annoy someone until the pull request is reviewed and merge the branch or resolve any issues they have found.
+
+### Addressing a Issue
