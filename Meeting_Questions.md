@@ -24,6 +24,8 @@
 * Average Ethereum transactions time was 12 secs now it's 19 secs With a all time high of 30 secs
 * There isn't really a compelling reason to not just use an oracle in our case on the private chain
 
+* no circulation paper looks simlar to what we are trying to do
+
 #### Blockchain data Entry
 Data is stored on any cloud platform at the desertion of the data subject with an associated entry on the private blockchain. With the following fields.
 * Data Location: Where to find the data.
