@@ -81,3 +81,13 @@ etc, etc.
 
 ```
 
+# Closing An issue
+
+## Documentation Label
+ You should leave a comment linking to the documentation location.
+
+Example:
+
+Issue: Make header for issues including required data.
+
+Closing comment: Can be found [here](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Using-Issues/)
