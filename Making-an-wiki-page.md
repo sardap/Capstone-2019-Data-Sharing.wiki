@@ -15,7 +15,7 @@ https://github.com/sardap/Capstone-2019-Data-Sharing.wiki.git
 ``` 
 git checkout -b "Making_an_wiki_page"
 ``` 
-3. Create the file (Im not telling you how)
+3. Create the file (Im not telling you how). However, filenames should be in PascalCase
 
 4. Write your page can use the following formats
 * Markdown
