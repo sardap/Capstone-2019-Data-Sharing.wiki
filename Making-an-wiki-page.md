@@ -1,12 +1,12 @@
-# Making an wiki page
+# Making a wiki page
 
-Wiki pages must be created for project wide documentation for the following topics.
+Wiki pages must be created for project-wide documentation for the following topics.
 * Spike Reports
 * Guides
 * Code Documentation
 * Architecture pages
 
-## Non specific instructions
+## Non-specific instructions
 1. Clone the wiki repo.
 ``` 
 https://github.com/sardap/Capstone-2019-Data-Sharing.wiki.git 
@@ -15,7 +15,7 @@ https://github.com/sardap/Capstone-2019-Data-Sharing.wiki.git
 ``` 
 git checkout -b "Making_an_wiki_page"
 ``` 
-3. Create the file (Im not telling you how). However, filenames should be in PascalCase
+3. Create the file (I'm not telling you how). However, filenames should be in lowercase-dashed.
 
 4. Write your page can use the following formats
 * Markdown
