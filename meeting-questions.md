@@ -44,7 +44,9 @@ Data Subjects when uploading their info could have a choice on which matchmakers
 
 
 ### Client Agenda
-* Get approval for user stories
+* About Github Giving access.
+* Show diagram Andrew and I created.
+* 
 
 ### Standup Agenda
 
