@@ -70,7 +70,7 @@ Why: The Broker will need to contact Data Subjects, Data Custodians and Data Con
 What: 
 * We need someone who understands how to create a user registration process.
 * Crete front end for people to register.
-* TBD: User accounts what's standard what's necessary.  
+* TBD: User accounts what standards are necessary.  
 
 ### Data polices
 Why: Brokers need data polices so they can fulfill to the data subjects privacy requirements.
@@ -87,6 +87,41 @@ What:
 * Payments from Data consumer to broker. 
 
 ### 
+
+## Components
+
+### Policy  
+**Fields**
+* Id
+* Where to access data
+* Metadata for searching
+* Conditions
+    * Who can buy
+* Price
+
+### Data Anonymizer
+**Inputs:**  
+* List of Medical Data.
+
+**Outputs:**  
+* List of Medical data.
+
+**Requirements:**
+* Be able to receive 
+
+### Data Broker Output API
+**Inputs:**
+* List of Medical data.
+
+**Outputs:**
+* interface for data consumer to fetch data.
+
+### Data Broker data fetcher
+**Inputs**
+* Where to access data.
+
+**Outputs:**
+* Medical data.
 
 
 
