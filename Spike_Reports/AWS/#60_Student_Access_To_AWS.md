@@ -1,4 +1,4 @@
-# Spike #2 - Getting Student access to AWS
+# Spike #60 - Getting Student access to AWS
 >Shane Vincent  - 25/03/19
 
 ## Goals / Deliverables
