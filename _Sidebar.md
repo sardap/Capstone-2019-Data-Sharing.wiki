@@ -1,0 +1,24 @@
+### Home
+* [Welcome](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki)
+
+### Spike reports
+**About**
+* [Spike problem](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/spike-problem)
+* [Spike wiki](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/spike-wiki)
+* [Spike report template](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/spike-report-template)
+
+**Documents**
+* **AWS**
+  * [How to access AWS as a student](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2360_Student_Access_To_AWS)
+
+* **ASP.NET**
+  * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
+
+* **Data**
+  * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Public-data-sources)
+  * [How to retrieve health data from Fitbit](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2359_Fetching_Fitbit_Data)
+
+* **Processes**
+  * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
+  * [Using Issues in Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/using-Issues)
+  * [How to write a Wiki page](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/making-an-wiki-page)
