@@ -15,7 +15,7 @@
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
 
 * **Data**
-  * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Pulbic-data-sources)
+  * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Public-data-sources)
   * [How to retrieve health data from Fitbit](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2359_Fetching_Fitbit_Data)
 
 * **Processes**
