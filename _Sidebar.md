@@ -20,5 +20,6 @@
 
 * **Processes**
   * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
+  * [Style Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2366_spike_style_guide)
   * [Using Issues in Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/using-Issues)
   * [How to write a Wiki page](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/making-an-wiki-page)
