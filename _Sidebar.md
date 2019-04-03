@@ -10,6 +10,7 @@
 **Documents**
 * **AWS**
   * [How to access AWS as a student](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2360_Student_Access_To_AWS)
+  * [Running ASP.NET on AWS](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2362_Running_ASP_dot_NET_on_AWS)
 
 * **ASP.NET**
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
