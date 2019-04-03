@@ -19,6 +19,9 @@
   * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Public-data-sources)
   * [How to retrieve health data from Fitbit](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2359_Fetching_Fitbit_Data)
 
+* **Blockchains**
+  * [Permissioned Blockchains](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2354_Permissioned_blockchains)
+
 * **Processes**
   * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
   * [Style Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2366_spike_style_guide)
