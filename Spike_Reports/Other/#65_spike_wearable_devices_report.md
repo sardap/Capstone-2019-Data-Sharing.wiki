@@ -47,5 +47,6 @@ The Apple watch is Wear OS (proprietary) based smartwatch released in 2018.  It 
 
 **Xiaomi Mi Band 3**    
 
-![Fitbit Versa](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Spike_Reports/Other/Resources/65/mi-band-3.jpg)
+![Fitbit Versa](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Spike_Reports/Other/Resources/65/mi-band-3.jpg)  
+
 The Mi band 3 is a Xiaomi proprietary operating system based smartwatch released in 2018.  It features a heart rate monitor, sleep tracker and step counter.  Using a smartphone companion app Mi Fit it can be synced to the Google Fit cloud.  It is a budget choice only costing approximately $30 USD.
