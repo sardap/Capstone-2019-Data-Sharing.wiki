@@ -10,6 +10,9 @@
 **Documents**
 * **AWS**
   * [How to access AWS as a student](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2360_Student_Access_To_AWS)
+  * [Running ASP.NET on AWS](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2362_Running_ASP_dot_NET_on_AWS)
+* **Other**
+  * [Wearable devices report](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2365_spike_wearable_devices_report)
 
 * **ASP.NET**
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
@@ -19,7 +22,11 @@
   * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Public-data-sources)
   * [How to retrieve health data from Fitbit](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2359_Fetching_Fitbit_Data)
 
+* **Blockchains**
+  * [Permissioned Blockchains](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2354_Permissioned_blockchains)
+
 * **Processes**
   * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
+  * [Style Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2366_spike_style_guide)
   * [Using Issues in Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/using-Issues)
   * [How to write a Wiki page](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/making-an-wiki-page)
