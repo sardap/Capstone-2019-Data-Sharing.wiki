@@ -48,7 +48,7 @@ Costs:
 * Click Save.
 * Click Create App to create the environment
 	
-Creating the environment will take about 10 minutes to complete. Once it is completed, the environment information that is displayed at the top of the page will reveal the URL of the web server that is running:
+Creating the environment will take about 10 minutes to complete. Once it is completed, the environment information that is displayed at the top of the page will reveal the URL of the web server that is running: (here)[http://tutorials-env.xg7ncc92bz.us-east-2.elasticbeanstalk.com]
 ![image](https://user-images.githubusercontent.com/48175765/55474069-00af9e00-565c-11e9-8e6f-db45f506bd76.png)
 
 Navigate to the URL and this message will be displayed if the server is running successfully:
