@@ -17,6 +17,7 @@ Research on how user registration are achieved using ASP.NET Core.
 
 ### Try the sample provided by Microsoft
 1. Clone the [sample code](https://github.com/aspnet/AspNetCore.Docs/tree/master/aspnetcore/security/authentication/identity/sample/src/ASPNETCore-IdentityDemoComplete) to your computer
+2. Open the project with Visual Studio
 
 ### Try to use Identity in a new project
 *This is only a test project to get familiar with Identity and see what it can do. Following this will not show you how to deploy the ASP.NET application to AWS.*
@@ -46,8 +47,8 @@ Identity can provide the application which includes it, generated source code fo
 
 *Note: The generated code is essential and basic; therefore, effort is still requirement to maintain this.*
 
+If we want to extend on the schema that ASP.NET Identity gives us, we will need to create a new model which inherits from `IdentityUser`.
+
 ## Open issues/risks
 
 * Integrating Identity with AWS services can be more complicated than using Azure
-
-## Recommendations
