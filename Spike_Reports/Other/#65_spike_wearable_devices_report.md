@@ -37,7 +37,7 @@ These are just a subset of the devices available from the brands listed above.
 The Gear S3 is a Tizen operating system based smart watch released in 2016.  It is available in 3 models, the Frontier, Frontier LTE and Classic LTE.  With the prime difference between the models is their look (classic vs frontier) and whether or not it has LTE connectivity.  It can monitor heart rate, sleep quality and step counting.  In addition to syncing with the Samsung health cloud it can also be synced to the Google Fit cloud.  The frontier edition is priced at $300
 
 **Fitbit Versa**  
-![Fitbit Versa](Resources/65/fitbit-versa.jpg)  
+![Fitbit Versa](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Spike_Reports/Other/Resources/65/fitbit-versa.jpg)  
 The Fitbit Versa is a Fitbit OS (proprietary) based smartwatch released in 2018.  There are three models the standard edition, the Special Edition, and the Lite Edition.  The primary differences are aesthetic, connectivity (no wifi for the lite) or features unrelated to the project (fitbit pay), with the exception of the lite edition lacking a stair tracker and a barometric altimeter.  It can monitor heart rate, sleep tracking and a calorie estimator.  They price is approximately $260
 
 
