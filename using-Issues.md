@@ -7,11 +7,8 @@
   - [Checklist](#checklist)
 - [Templates](#templates)
   - [General Issue](#general-issue)
-  - [Description](#description)
-  - [Relevant links](#relevant-links)
   - [Spike Report Issue](#spike-report-issue)
   - [Bug Issue](#bug-issue)
-  - [Description](#description-1)
 - [Closing An issue](#closing-an-issue)
   - [Documentation Label](#documentation-label)
 
@@ -60,7 +57,7 @@ _Suggestion: Put links for spike report, references to your solution for this is
 
 **Preview**
 
-## Description
+## Description <!-- omit in toc -->
 _Write a few lines here about the issue_
 
 * **Estimation (hours)** _0.5 or 1 or 2 or 3 or etc._
@@ -68,7 +65,7 @@ _Write a few lines here about the issue_
 * **Deadline (optional)** 
 * **Priority** _Low, N/A, Medium, High and Dear God_
 
-## Relevant links
+## Relevant links <!-- omit in toc -->
 _Suggestion: Put links for spike report, references to your solution for this issue here_
 
 ## Spike Report Issue
@@ -134,7 +131,7 @@ Labels:
 
 ---
 
-## Description 
+## Description <!-- omit in toc -->
 
 After commit a5c3785ed8d6a35868bc169f07e40e889087fd2e when x is pressed 20 times and you spin around 3 / 4 times the page crashes and dumps this.
 
@@ -146,7 +143,6 @@ etc, etc.
 * **Component**: Customer_Login
 
 ---
-
 
 # Closing An issue
 
