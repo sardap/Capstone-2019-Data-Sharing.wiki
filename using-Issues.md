@@ -34,7 +34,7 @@ An issue is considered to have been provided enough information when it has at l
 2. Estimation (required for knowing how much we can carry in a sprint)
 3. Appropriate labels to be added
 4. Milestone (default to Backlog)
-5. Project (default to Backlog Board)
+5. Project (default to Backlog Board) - a card can belong to many sprints but it cannot currently be in a sprint and in a backlog
 
 # Templates
 To make everyone's life easier, you can save the template as your saved reply. Or you can visit here every time you create an issue.
