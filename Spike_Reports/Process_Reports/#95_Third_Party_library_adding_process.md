@@ -1,4 +1,4 @@
-# Spike #85 - Fetching Data from Google Fit Cloud
+# Spike #85 - Process for adding third-party librariesd
 
 >*Shane Vincent - 09/04/2019*
 
