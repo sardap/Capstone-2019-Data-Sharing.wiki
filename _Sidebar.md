@@ -32,3 +32,4 @@
   * [Style Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2366_spike_style_guide)
   * [Using Issues in Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/using-Issues)
   * [How to write a Wiki page](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/making-an-wiki-page)
+  * [Adding a third-party library](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2385_Third_Party_library_adding_process)
