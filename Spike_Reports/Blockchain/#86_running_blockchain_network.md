@@ -1,7 +1,7 @@
 ### Spike Number: 
 ### Spike Title: 
 
-**name of author** Paul Sarda, Ahmed
+**name of author** Paul Sarda
 **date** 11/04/2019
 
 ### Goals / Deliverables
