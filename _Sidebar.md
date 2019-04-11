@@ -29,6 +29,7 @@
 
 * **Blockchains**
   * [Permissioned Blockchains](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2354_Permissioned_blockchains)
+  * [Writing Smart Filters](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2387_Writing_Smart_Filters)
 
 * **Processes**
   * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
