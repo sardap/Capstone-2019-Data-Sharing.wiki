@@ -98,7 +98,8 @@ The Apache 2.0 license is similar to the MIT license but much more longly worded
 
 Examples of projects using this license: Apache web server, Apache Tomcat, Android (not including Linux or Bionic libc), IntelliJ IDEA, Subverson
 
-### Mozilla Public License v2 (MPLv2)
+### Mozilla Public License v2 (MPLv2)  
+[MPLv2](https://opensource.org/licenses/MPL-2.0)
 **Tl;Dr:** File based copyleft.  The source code for the files under the MPLv2 must be made available when redistributing the software and the greater work can be licensed however.  With some exceptions.  
 
 **Use in project:** Yes.
@@ -111,7 +112,8 @@ Ie this is a clause to make it compatible with the GPL.
 
 Examples of projects using this license: Firefox, Bugzilla, LibreOffice.
 
-### Common Development and Distribution License (CDDL)
+### Common Development and Distribution License (CDDL)  
+[CDDL](https://opensource.org/licenses/CDDL-1.0)  
 Tl;Dr File based copyleft.  The source code for the files under the CDDL must be made available when redistributing the software and the greater work can be licensed however.  With some exceptions.  
 
 **Use in project:** Yes, with caution.  Consult if also working with other copyleft code.  
@@ -121,7 +123,7 @@ CDDL allows the free use and distribution of source and binaries provided the or
 
 Examples of projects using this license: OpenSolaris/Illumos, OpenZFS, DTrace
 
-### Open issues/risks]:
+### Open issues/risks:
 Tracking the use of licenses throughout components is still a problem to be solved (See issue 95).  And not all licenses are covered in this document and how they combine with each other.  
 
 

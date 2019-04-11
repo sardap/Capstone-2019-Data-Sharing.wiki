@@ -38,7 +38,7 @@ Perform a quick code evaluation. If the library requires a lot of manual work be
 
 ### Licensing
 
-Only some licenses will work with our project. Check the [license page on the wiki](https://insert.link.here) for compatible licenses.
+Only some licenses will work with our project. Check the [license page on the wiki](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2385_spike_acceptable_licenses) for compatible licenses.
 If you end up adding this library to the project then you must also add the license of the third-party library to the [wiki page for used licences](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Third_party_libraries_used)
 
 ### Adding it to the wiki
