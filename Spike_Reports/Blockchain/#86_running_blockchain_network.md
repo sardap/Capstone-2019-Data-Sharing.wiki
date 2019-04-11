@@ -16,7 +16,7 @@
 
 ### Tasks Undertaken
 * Referred to [#77 starting a Nectar server guide]([https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2377_nectar_setup_guide])
-* Referred to mulitchain getting started guide
+* Referred to multichain getting started guide
 * Started single node
 * Created script to install Multichain from a blank system
 * Ran script on new instances and connected them to network
