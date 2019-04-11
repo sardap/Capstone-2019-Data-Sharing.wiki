@@ -78,7 +78,7 @@ Approval is required to activate the filter on a stream using ````approvefrom```
 To deactivate a stream filter, applying the same process as ````approvefrom```` but with ````"approve":false```` instead.
 
 #### Smart Filter Determinism
-Certain JavaScript features omitted from filter code includes;
+Certain JavaScript features are omitted from filter code includes;
 - Checking the time - ````Date.now()```` returns as undefined
 - Random numbers - ````Math.random()````returns as undefined
 - Complex math functions - ````Math.sin()```` and many others returns as undefined
