@@ -31,7 +31,7 @@
 
 #### Installing Multichain on nectar instance
 1. Connect to your nectar node
-2. Copy this bash script **LINK HERE** onto the server
+2. Copy this bash script **LINK HEREAFTER MERGE REQUEST APPROVED** onto the server
 3. Run script
 
 #### Creating / Starting a Multichain network
@@ -64,7 +64,7 @@ Node ready.
 
 #### Connecting to an existing Multichain network
 **Notes:**
-* You will Have to open the port on nectar **LINK HERE**
+* You will Have to open the port on nectar **LINK HERE AFTER SPIKE REPORT IS COMPLETE**
 
 1. When you created your network you should see a line like this ``` multichaind testChain@192.168.0.1:25565 ```
 2. Copy that command and paste it onto the joining node you should see the below output
