@@ -1,6 +1,6 @@
 # Spike #87 - Writing a Smart Filter
 
->Ahmad Bin Amzah – 11/04/2019
+>*Ahmad Bin Amzah – 11/04/2019*
 
 ## Goals / Deliverables
 
