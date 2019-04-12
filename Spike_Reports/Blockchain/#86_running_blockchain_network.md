@@ -1,20 +1,17 @@
-### Spike Number: 
-### Spike Title: 
+# Spike #86 - Running Blockchain Network
+>*Paul Sarda - 11/04/2019*
 
-**name of author** Paul Sarda
-**date** 11/04/2019
-
-### Goals / Deliverables
+## Goals / Deliverables
 * How to start Multichain nodes 
 * join Multichain network 
 
-### Technologies, Tools and Resources Used
+## Technologies, Tools and Resources Used
 * Links
     * https://www.Multichain.com/getting-started/
     * https://github.com/Multichain
 
 
-### Tasks Undertaken
+## Tasks Undertaken
 * Referred to [#77](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2377_nectar_setup_guide)
 * Referred to multichain getting started guide
 * Started single node
@@ -22,19 +19,19 @@
 * Ran script on new instances and connected them to network
 
 
-### What we found out:
+## What we found out:
 
-#### System requirements 
+### System requirements 
 * https://www.Multichain.com/download-install/
 * 512MB RAM
 * 1GB Disk space
 
-#### Installing Multichain on nectar instance
+### Installing Multichain on nectar instance
 1. Connect to your nectar node
 2. Copy this bash script **LINK HEREAFTER MERGE REQUEST APPROVED** onto the server
 3. Run script
 
-#### Creating / Starting a Multichain network
+### Creating / Starting a Multichain network
 1. Create Chain ``` multichain-util create testChain ``` 
 2. Initialise / Start existing Chain ```multichaind testChain -daemon```
 
@@ -59,10 +56,10 @@ Listening for API requests on port 25564 (local only - see rpcallowip setting)
 Node ready.
 ```
 
-#### Getting to interactive mode
+### Getting to interactive mode
 1. Run this command ``` multichain-cli testChain ```
 
-#### Connecting to an existing Multichain network
+### Connecting to an existing Multichain network
 **Notes:**
 * You will Have to open the port on nectar **LINK HERE AFTER SPIKE REPORT IS COMPLETE**
 
@@ -82,7 +79,7 @@ multichain-cli testChain grant 11111111111111111111111111111111111111 connect,se
 4. Run the ``` multichaind testChain@192.168.0.1:25565 ``` command again on the connecting node
 5. Now on both nodes run ```getpeerinfo``` you should see two entires for both nodes
 
-### Recommendations:
+## Recommendations:
 * Spike report on nectar ports
 * Spike report on Multichain permissions 
 * Spike report using multichian API calls
