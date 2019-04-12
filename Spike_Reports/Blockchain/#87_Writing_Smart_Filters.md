@@ -117,7 +117,7 @@ Below are a set of multichain-cli commands to demostrate the creation and applic
 - ````approvefrom [admin address] filter1 false````  
 - ````createfrom [admin address] stream stream1 true````  
 6. Create a stream filter:  
-````create streamfilter filter2 '{}' 'function filterstreamitem() { var item=getfilterstreamitem(); if (item.keys.length<2) return "At least two keys required"; }'````
+- ````create streamfilter filter2 '{}' 'function filterstreamitem() { var item=getfilterstreamitem(); if (item.keys.length<2) return "At least two keys required"; }'````
 7. See filter listed, approve it, and see its status:  
 - ````liststreamfilters````  
 - ````approvefrom [admin address] filter2 '{"for":"stream1","approve":true}'````  
