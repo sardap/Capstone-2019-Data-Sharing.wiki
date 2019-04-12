@@ -105,25 +105,25 @@ Badly written filters can result into infinite loops. MultiChain offers several 
 #### Deploy Smart Filter Tutorial
 Below are a set of multichain-cli commands to demostrate the creation and application of filters;
 1. Run ````listpermissions admin```` and copy the displayed address.
-2. Create a transaction filter:
+2. Create a transaction filter:  
 ````create txfilter filter1 '{}' 'function filtertransaction() { var tx=getfiltertransaction(); if (tx.create) return "Stream creation temporarily disabled"; }'````
-3. See filter listed, retrieve its code and approve it using an admin address:
-````listtxfilters````,
-````getfiltercode filter1````,
-````approvefrom [admin address] filter1 true````
-4. Create a stream that the filter blocks:
+3. See filter listed, retrieve its code and approve it using an admin address:  
+````listtxfilters````  
+````getfiltercode filter1````  
+````approvefrom [admin address] filter1 true````  
+4. Create a stream that the filter blocks:  
 ````createfrom [admin address] stream stream1 true````
-5. Error should be shown. Disable the filter and create a stream again:
-````approvefrom [admin address] filter1 false````,
-````createfrom [admin address] stream stream1 true````
-6. Create a stream filter:
+5. Error should be shown. Disable the filter and create a stream again:  
+````approvefrom [admin address] filter1 false````  
+````createfrom [admin address] stream stream1 true````  
+6. Create a stream filter:  
 ````create streamfilter filter2 '{}' 'function filterstreamitem() { var item=getfilterstreamitem(); if (item.keys.length<2) return "At least two keys required"; }'````
-7. See filter listed, approve it, and see its status:
-````liststreamfilters````,
-````approvefrom [admin address] filter2 '{"for":"stream1","approve":true}'````,
-````liststreams stream1 true````
-8. Attempt to publish a stream item with only one key:
+7. See filter listed, approve it, and see its status:  
+````liststreamfilters````  
+````approvefrom [admin address] filter2 '{"for":"stream1","approve":true}'````  
+````liststreams stream1 true````  
+8. Attempt to publish a stream item with only one key:  
 ````publish stream1 key1 012345````
-9. Error should be shown. Disable the filter and publish the stream item again:
-````approvefrom [admin address] filter2 '{"for":"stream1","approve":false}'````,
-````publish stream1 key1 012345````
+9. Error should be shown. Disable the filter and publish the stream item again:  
+````approvefrom [admin address] filter2 '{"for":"stream1","approve":false}'````  
+````publish stream1 key1 012345````  
