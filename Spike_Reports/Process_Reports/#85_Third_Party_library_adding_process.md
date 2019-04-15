@@ -14,8 +14,6 @@ It will include the processes of checking the library/software, checking whether
 
 ## What we found out
 
-Describe what you discovered relating to the outcomes of the spike.  Use screenshots, graphs, code examples etc.  For code examples avoid screenshots and use the code tags.
-
 ### Checking the library/software
 
 Figure out if it is a good fit: 
@@ -35,7 +33,10 @@ Only some licenses will work with our project. Check the [acceptable license pag
 
 ### Adding it to the wiki
 
-If you end up adding this library to the project then you must also add the license of the third-party library to the [wiki page for used licences](https://docs.google.com/spreadsheets/d/1JBfES5GyR0PX2k0xXWG1XyFLgJ7_VYJK9HWqUOIve1s/edit?usp=sharing)
+If you end up adding this library to the project then you must also add the license of the third-party library to the [wiki page for used licences]
+
+(https://docs.google.com/spreadsheets/d/1JBfES5GyR0PX2k0xXWG1XyFLgJ7_VYJK9HWqUOIve1s/edit?usp=sharing)
 Add details about the third-party library to the wiki, including where it was found, who added it, what licenses it used, etc.
+
 In the case of adding third-party software, also include the same information for any components of that software and what licenses those components use as well.
 
