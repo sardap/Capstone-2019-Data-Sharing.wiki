@@ -1,6 +1,7 @@
 # Spike #85 - Process for adding third-party libraries
 
 >*Shane Vincent - 09/04/2019*
+>*Updated: 15/04/19*
 
 ## Goals / Deliverables
 
