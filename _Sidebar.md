@@ -14,7 +14,7 @@
   
 * **Other**
   * [Wearable devices report](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2365_spike_wearable_devices_report) 
-  * [Third-party libraries used](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/Third_party_libraries_used)
+  * [Third-party libraries/software used](https://docs.google.com/spreadsheets/d/1JBfES5GyR0PX2k0xXWG1XyFLgJ7_VYJK9HWqUOIve1s/edit?usp=sharing)
   
 * **Nectar**
   * [Nectar Setup Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2377_nectar_setup_guide)
