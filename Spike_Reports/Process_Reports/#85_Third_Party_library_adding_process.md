@@ -31,7 +31,7 @@ Evaluate whether it is worthwhile. Have a look around where you have found it an
 
 ### Licensing
 
-Only some licenses will work with our project. Check the [acceptable license page on the wiki](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2385_spike_acceptable_licenses) to figure out whether the license of that library/software is appropriate for use in our project.
+Only some licenses will work with our project. Check the [acceptable license page on the wiki](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2384_spike_acceptable_licenses) to figure out whether the license of that library/software is appropriate for use in our project.
 
 ### Adding it to the wiki
 
