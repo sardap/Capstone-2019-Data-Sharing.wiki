@@ -12,9 +12,6 @@ Report (this document) on
 4. How containers are relevant to microservices  
 5. What is Docker
 
-### Technologies, Tools and Resources Used
-eg nodejs, visual studio, gcc
-
 ### What we found out:
 
 #### 1 What a microservice is in comparison to a monolithic service  
