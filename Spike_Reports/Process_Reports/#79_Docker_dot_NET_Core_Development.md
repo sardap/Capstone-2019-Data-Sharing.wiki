@@ -13,6 +13,7 @@ Find a method of making a .NET project run as a container in Docker.
 * [Docker Compose in 12 minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko&t=2s)
 * [Dockerize a .NET Core Application](https://docs.docker.com/engine/examples/dotnetcore/)
 * [Containerize a .NET Core App](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
+* [Docker Man page references](https://docs.docker.com/engine/reference/commandline/docker/)
 
 ## What we found out
 
@@ -140,3 +141,8 @@ If you container is running a **Console application** and you wish to check the 
 sig-proxy=false allows you to use CTRL + C to exit the attachment and not halt execution of the container.
 
 ![image](https://user-images.githubusercontent.com/48175765/56707712-4f34f180-675d-11e9-929b-562dc58fe42a.png)
+
+### Docker commands  
+* List all running containers: `docker ps`  
+* Remove a container: `docker rm -container` eg `docker rm foo`  
+* Many more commands available (copy files, diff containers, exec a command inside a container etc).  [See man page reference](https://docs.docker.com/engine/reference/commandline/docker/)
