@@ -59,7 +59,7 @@ When deciding to virtualise, you must first decide where in the stack of abstrac
 
 A container is a virtual machine, only instead of virtualising the hardware instead the operating system is virtualised.  The benefit of this is it removes the abstraction of physical hardware.  See diagram:  
 
-[hardware VM vs OS vm diagram](https://blog.netapp.com/wp-content/uploads/2016/03/Screen-Shot-2018-03-20-at-9.24.09-AM-1024x548.png)
+![hardware VM vs OS vm diagram](https://blog.netapp.com/wp-content/uploads/2016/03/Screen-Shot-2018-03-20-at-9.24.09-AM-1024x548.png)
 
 In the hardware VM, when a program wants to perform disk I/O it has to make a system call to write to a file, the guest operating system then writes filesystem on a virtual disk, create a supercall to the hypervisor, which then writes to a file backing the the guest hard drive by making a system call, where the host operating system writes to the filesystem sending the write to the physical device.  
 
