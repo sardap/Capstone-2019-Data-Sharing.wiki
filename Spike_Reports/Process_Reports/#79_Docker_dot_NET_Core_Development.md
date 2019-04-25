@@ -1,4 +1,4 @@
-# Spike #79 - Fetching Data from Google Fit Cloud
+# Spike #79 - Docker dot NET Core Development
 
 >*Shane Vincent - 22/04/2019*
 
