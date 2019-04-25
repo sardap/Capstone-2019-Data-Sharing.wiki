@@ -22,6 +22,7 @@
 * **ASP.NET**
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
   * [User registration (Identity) with ASP.NET Core](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2352-User-registration-with-ASP.NEP-Core)
+  * [Docker dot NET Core Development](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2379_Docker_dot_NET_Core_Development)
 
 * **Data**
   * [Available public health data sources](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2364-Public-data-sources)
