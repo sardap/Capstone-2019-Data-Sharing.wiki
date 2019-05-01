@@ -14,11 +14,11 @@
 
 ## What we found out
 
-Multichain offers a JSON-RPC API that can be used to access and manage the blockchain remotely. There are several different methods to access and execute Multichain API calls. One of them involves using third-party libraries which provides convenient wrappers that enable applications to interact with Multichain. All third-party libraries provide basic blockchain API calls such as ```getaddress```, ```getinfo```, etc. However, a majority of them do not support the creation and implementation of Smart Filters which is vital to this project. Fortunately, there are methods that do not require the use of third-party libraries.
+Multichain offers a JSON-RPC API that can be used to access and manage the blockchain remotely. There are several different methods to access and execute Multichain API calls. One of them involves using third-party libraries which provides convenient wrappers that enable applications to interact with Multichain. However, There are methods that do not require the use of third-party libraries.
 
 ### Using POST to execute Multichain API calls
 
-Multichain API calls can be sent via a POST request to the Multichain Blockchain which can be done by any language that supports HTTP basic authentication. There are several requirements to use this method;
+Multichain API calls can be sent via a POST request to the Multichain Blockchain which needs be done by any language that supports HTTP basic authentication. There are several requirements to use this method;
 
 1. Acquire the IP address of the node instance and the RPC port which is obtained via running the command ```multichain-cli [chain-name] getblockchaininfo``` under "default-rpc-port".
 2. Acquire the RPC username and password obtained by reading the file ```multichain.conf``` in the ```~/.multichain/[chain-name]/``` directory.
