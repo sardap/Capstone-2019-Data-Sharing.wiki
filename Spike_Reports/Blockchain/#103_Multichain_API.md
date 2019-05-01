@@ -23,6 +23,7 @@ Multichain API calls can be sent via a POST request to the Multichain Blockchain
 1. Acquire the IP address of the node instance and the RPC port which is obtained via running the command ```multichain-cli [chain-name] getblockchainparams``` under "default-rpc-port".
 2. Acquire the RPC username and password obtained by reading the file ```multichain.conf``` in the ```~/.multichain/[chain-name]/``` directory.
 3. Allow RPC connections by adding the ```rpcallowip=``` setting to the ```multichain.conf``` and specifying the IP addresses permitted to make RPC connections to Multichain. Although it is advised not to use "0.0.0.0/0" to allow any address to make connections, for the purposes of testing, this can make it easier seeing as we are working on a prototype.
+4. After specifying allowed IP addresses, the node needs to restart. Simply execute the following commands; ```multichain-cli [chain_name] stop```, ```multichaind [chain_name] -daemon```
 
 After fulfilling the requirements, HTTP basic authentication with the RPC username and password to the appropiate IP address and RPC port could be used with an API to send JSON which will execute Multichain JSON-RPC calls listed [here](https://www.multichain.com/developers/json-rpc-api/). JSON would be stored in the POST body in the format;
 
