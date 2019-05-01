@@ -14,7 +14,7 @@
 
 ## What we found out
 
-Multichain offers a JSON-RPC API that can be used to access and manage the blockchain remotely. There are several different methods to access and execute Multichain API calls. One of them involves using third-party libraries which provides convenient wrappers that enable applications to interact with Multichain. However, There are methods that do not require the use of third-party libraries.
+Multichain offers a JSON-RPC API that can be used to access and manage the blockchain remotely. There are several different methods to access and execute Multichain API calls. One of them involves using third-party libraries which provides convenient wrappers that enable applications to interact with Multichain. However, there are methods that do not require the use of third-party libraries.
 
 ### Using POST to execute Multichain API calls
 
