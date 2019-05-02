@@ -51,7 +51,7 @@ Postman-Token: db128892-1e9b-46fb-8cd3-28d06cae06c7
 
 {"method":"getstreaminfo","params":["stream1"],"id":"123","chain_name":"chain1"}
 ```
-6. After sending the request, the HTTP response will return information of "stream1" within the message body as JSON data;
+6. After sending the request, the HTTP response will return information about "stream1" within the message body as JSON data;
 ```javascript
 {
     "result": {
