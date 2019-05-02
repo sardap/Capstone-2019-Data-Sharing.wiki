@@ -26,6 +26,7 @@ If something is missing, use your initiative as to what makes sense and update t
 
 #### Front-end style guide
 At the moment, we are using Bootstrap for our current look and feel. Refer to https://getbootstrap.com/docs/4.2/getting-started/introduction/ for the front-end style guide.
+Additionally, for all of our icons, we use Font Awesome (https://fontawesome.com/).
 
 ### Exceptions  
 If importing a library that requires modification to be fit for use, follow the convention used within the library.  
