@@ -72,7 +72,7 @@ Bear in mind that the above app must have been published before this would funct
 The Image being built from here is dotnet SDK 2.2
 
 The COPY command is copying the contents of the 'publish' folder on the host into a folder in the Container called app
-The ENTRYPOINT command is telling Docker to configure the container to run as an executable, and where to begin execution of your app. When this command ends, the container will stop.  Additional arguments will be passed as command line arguments to the executed application eg `ENTRYPOINT ["dotnet", "app/myapp.dll" "arg1" "arg2"]
+The ENTRYPOINT command is telling Docker to configure the container to run as an executable, and where to begin execution of your app. When this command ends, the container will stop.  Additional arguments will be passed as command line arguments to the executed application eg `ENTRYPOINT ["dotnet", "app/myapp.dll" "arg1" "arg2"]`
 
 * For an **ASP.NET project**, place the following code:
 
