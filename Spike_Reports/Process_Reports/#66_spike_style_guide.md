@@ -24,5 +24,8 @@ If there is an absence of a guide there, identify if there is a common or a pref
 
 If something is missing, use your initiative as to what makes sense and update this document for others to use later.  
 
+#### Front-end style guide
+At the moment, we are using Bootstrap for our current look and feel. Refer to https://getbootstrap.com/docs/4.2/getting-started/introduction/ for the front-end style guide.
+
 ### Exceptions  
 If importing a library that requires modification to be fit for use, follow the convention used within the library.  
