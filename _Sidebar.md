@@ -38,7 +38,8 @@
   * [Permissioned Blockchains](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2354_Permissioned_blockchains)
   * [Writing Smart Filters](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2387_Writing_Smart_Filters)
   * [Running Blockchain Network](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2386_running_blockchain_network)
-  * [Multichain API](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23103_Multichain_API) 
+  * [Multichain API](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23103_Multichain_API)
+  * [Select and finalize BCF database technology](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23105_Select_and_finalize_BCF_database_technology)
 
 * **Processes**
   * [Plugins for Git](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2351-spike-report-plugins-to-assist-with-git)
