@@ -19,6 +19,7 @@
 
 * **REST**
   * [REST API error best practice](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23100_REST_API_error_best_practice)
+  * [How to make a REST API in .NET](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23102_REST_API_in_dot_NET)
 
   
 * **Nectar**
