@@ -76,7 +76,8 @@ The ENTRYPOINT command is telling Docker to configure the container to run as an
 
 * For an **ASP.NET project**, place the following code:
 
-	```		FROM microsoft/dotnet:sdk AS build-env
+	```		
+			FROM microsoft/dotnet:sdk AS build-env
 			WORKDIR /app
 			
 			# Copy csproj and restore as distinct layers
