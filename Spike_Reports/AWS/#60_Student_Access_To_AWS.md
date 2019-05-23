@@ -20,6 +20,9 @@ AWS documentation:
 * You will have to wait up to 48 hours for Amazon to approve your account and you will receive this revification by email. The email will contain detailed information about how to access your benefits, including important login information.
 ### Services available to students
 * Amazon Educate grants are based upon whether our organization is a member institution of Amazon: $100 in AWS credits per student at member institutions; $40 in credits at non-member institutions. 
+
+* **Note:** Apply all of these credits to a single account as AWS does **not** allow transfers of credits between accounts.
+
 These credits can be used the following AWS services: 
 * AWS Budgets
 * AWS CloudTrail
