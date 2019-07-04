@@ -46,39 +46,38 @@ Andrew Davis
    - Give it a unique name as it will error out if you try to create an instance with a name already in use.  
     `$openstack server create --flavor m1.small --image afccf48a-9426-4618-86dc-0ceb636f0169 --nic net-id=5033cd0e-e4c7-4ff6-ae11-b384fa8613e0 --key-name YOUR_KEY_NAME_HERE --security-group default YOUR_INSTANCE_NAME_HERE`
     If it was successful you should get output similar to this:  
-    ````
-+-----------------------------+-------------------------------------------------------------------------------+
-| Field                       | Value                                                                         |
-+-----------------------------+-------------------------------------------------------------------------------+
-| OS-DCF:diskConfig           | MANUAL                                                                        |
-| OS-EXT-AZ:availability_zone |                                                                               |
-| OS-EXT-STS:power_state      | NOSTATE                                                                       |
-| OS-EXT-STS:task_state       | scheduling                                                                    |
-| OS-EXT-STS:vm_state         | building                                                                      |
-| OS-SRV-USG:launched_at      | None                                                                          |
-| OS-SRV-USG:terminated_at    | None                                                                          |
-| accessIPv4                  |                                                                               |
-| accessIPv6                  |                                                                               |
-| addresses                   |                                                                               |
-| adminPass                   | ue55ea5boF6V                                                                  |
-| config_drive                |                                                                               |
-| created                     | 2019-07-04T02:39:07Z                                                          |
-| flavor                      | m1.small (0)                                                                  |
-| hostId                      |                                                                               |
-| id                          | 54e7108b-3f24-44d3-8f76-f1a4f3bd854d                                          |
-| image                       | NeCTAR Ubuntu 18.04 LTS (Bionic) amd64 (afccf48a-9426-4618-86dc-0ceb636f0169) |
-| key_name                    | Andrew                                                                        |
-| name                        | Bionic_Test                                                                   |
-| progress                    | 0                                                                             |
-| project_id                  | 6f82b0ac2aa24e4289f83643f35ee286                                              |
-| properties                  |                                                                               |
-| security_groups             | name='d04afccf-6c3f-4cda-99e2-3c538ec4e09c'                                   |
-| status                      | BUILD                                                                         |
-| updated                     | 2019-07-04T02:39:08Z                                                          |
-| user_id                     | 7342ae82d7f14df5aa4803e02a223b05                                              |
-| volumes_attached            |                                                                               |
-+-----------------------------+-------------------------------------------------------------------------------+
-````
+`+-----------------------------+-------------------------------------------------------------------------------+`
+`| Field                       | Value                                                                         |`
+`+-----------------------------+-------------------------------------------------------------------------------+`
+`| OS-DCF:diskConfig           | MANUAL                                                                        |`
+`| OS-EXT-AZ:availability_zone |                                                                               |`
+`| OS-EXT-STS:power_state      | NOSTATE                                                                       |`
+`| OS-EXT-STS:task_state       | scheduling                                                                    |`
+`| OS-EXT-STS:vm_state         | building                                                                      |`
+`| OS-SRV-USG:launched_at      | None                                                                          |`
+`| OS-SRV-USG:terminated_at    | None                                                                          |`
+`| accessIPv4                  |                                                                               |`
+`| accessIPv6                  |                                                                               |`
+`| addresses                   |                                                                               |`
+`| adminPass                   | ue55ea5boF6V                                                                  |`
+`| config_drive                |                                                                               |`
+`| created                     | 2019-07-04T02:39:07Z                                                          |`
+`| flavor                      | m1.small (0)                                                                  |`
+`| hostId                      |                                                                               |`
+`| id                          | 54e7108b-3f24-44d3-8f76-f1a4f3bd854d                                          |`
+`| image                       | NeCTAR Ubuntu 18.04 LTS (Bionic) amd64 (afccf48a-9426-4618-86dc-0ceb636f0169) |`
+`| key_name                    | Andrew                                                                        |`
+`| name                        | Bionic_Test                                                                   |`
+`| progress                    | 0                                                                             |`
+`| project_id                  | 6f82b0ac2aa24e4289f83643f35ee286                                              |`
+`| properties                  |                                                                               |`
+`| security_groups             | name='d04afccf-6c3f-4cda-99e2-3c538ec4e09c'                                   |`
+`| status                      | BUILD                                                                         |`
+`| updated                     | 2019-07-04T02:39:08Z                                                          |`
+`| user_id                     | 7342ae82d7f14df5aa4803e02a223b05                                              |`
+`| volumes_attached            |                                                                               |`
+`+-----------------------------+-------------------------------------------------------------------------------+`
+
 
 6. Check the Nectar web interface to see if you instance has been created.  It should have created an Ubuntu 18.04 (based off the image ID) and create a public IP address.  Wait until the status says `active`
 
