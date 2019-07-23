@@ -44,7 +44,7 @@ Andrew Davis
 5. Hello-world the tools to test everything works.  
    - Don't just copy paste this command, it requires you also select your ssh key based on the name you gave it when you set it up via the Nectar dashboard.  
    - Give it a unique name as it will error out if you try to create an instance with a name already in use.  
-    `$openstack server create --flavor m1.small --image afccf48a-9426-4618-86dc-0ceb636f0169 --nic net-id=5033cd0e-e4c7-4ff6-ae11-b384fa8613e0 --key-name YOUR_KEY_NAME_HERE --security-group default YOUR_INSTANCE_NAME_HERE`
+    `$openstack server create --flavor m1.small --image afccf48a-9426-4618-86dc-0ceb636f0169 --nic net-id=5033cd0e-e4c7-4ff6-ae11-b384fa8613e0 --key-name YOUR_KEY_NAME_HERE --availability-zone swinburne-01 --security-group default YOUR_INSTANCE_NAME_HERE`
     If it was successful you should get output that lists a bunch of key value pairs.
 
 
