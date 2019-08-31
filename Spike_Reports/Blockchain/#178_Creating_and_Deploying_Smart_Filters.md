@@ -4,7 +4,7 @@
 
 ## Goals / Deliverables
 
-- Create most basic chain code;
+- Create most basic chain code
 	- How to deploy
 	- How to apply to data streams
 	- Basic chain code rules
@@ -42,28 +42,28 @@ To enable Smart Filters on data streams, Stream filters can be used to define ru
 
 To deploy transaction filters;
 
-1. Create a transaction filter by entering the command: 
+1. Create a transaction filter by entering the command: <br />
 ```create txfilter [filter-name] '{}' '[javascriptcode]'```
-E.g.
+<br />E.g.<br />
 ```create txfilter filter1 '{}' 'function filtertransaction(){var tx=getfiltertransaction();return check(item);}function check(tx){if (tx.vout.length<1)return "At least one output required";}'```
 
 2. Run ```listpermissions admin``` and copy the address displayed.
 
-3. Check if the filter exist by listing the transaction filters via:
+3. Check if the filter exist by listing the transaction filters via:<br />
 ```listtxfilters```
 
-4. Approving it for deployment using admin address:
+4. Approving it for deployment using admin address:<br />
 ```approvefrom [admin-address] [filter-name] true``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false".
 
 To deploy stream filters;
 
-1. Create a stream filter by entering the command:
+1. Create a stream filter by entering the command:<br />
 ```create streamfilter [filter-name] '{}' '[javascriptcode]'```
 
 2. Run ```listpermissions admin``` and copy the address displayed.
 
-3. Check if the filter exist by listing the stream filters via:
+3. Check if the filter exist by listing the stream filters via:<br />
 ```liststreamfilters```
 
-4. Approving it for deployment using admin address:
+4. Approving it for deployment using admin address:<br />
 ```approvefrom [admin-address] [filter-name] '{"for":"[stream-name]","approve":true}'``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false".
