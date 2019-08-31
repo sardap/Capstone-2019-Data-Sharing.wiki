@@ -18,7 +18,7 @@
 In Multichain, Smart Filters are a piece of code embedded in the blockchain that allows rules to be defined regarding the validity of transactions or stream items, with Smart Filters being written in JavaScript. Multichain supports two types of Smart Filters; Transaction filters and Stream filters. Transaction filters define rules about whether a transaction is valid by examining transaction's input, outputs and metadata. Stream filters define whether a stream itme is valid by examining data together with the item's publishers and keys.
 
 ### Creating Smart Filters
-Smart Filters are written in JavaScript with access to call backs such as ```getassetinfo()``` and ```getfiltertransaction()```. More information about callbacks filters can use are listed here. The following is an example of a simple transaction filter that rejects transactions with less than one outputs;
+Smart Filters are written in JavaScript with access to call backs such as ```getassetinfo()``` and ```getfiltertransaction()```. More information about callbacks filters can use are listed [here](https://www.multichain.com/developers/smart-filters/). The following is an example of a simple transaction filter that rejects transactions with less than one outputs;
 
 ```javascript
 function filtertransaction()
