@@ -36,6 +36,13 @@ function check(tx)
 
 Smart Filters have to include function names of either ```filtertransaction()``` or ```filterstreamitem()``` depending on what type of filter is used. If a non-empty string is returned, the transaction or stream item is rejected. Additionally, filter functions obtain information via the use of callbacks rather than function parameters.
 
+Certain JavaScript features are omitted from filter code including;
+- Checking the time - ````Date.now()```` returns as undefined
+- Random numbers - ````Math.random()````returns as undefined
+- Complex math functions - ````Math.sin()```` and many others returns as undefined
+- External services - No access to network, disk or other processes
+- Multi-threading - all code execute sequentially
+
 To enable Smart Filters on data streams, Stream filters can be used to define rules of whether a stream item is valid and are independently checked by every node when retrieving data from a stream. Transaction filters can also be utilised to apply rules to any stream item in any transaction.
 
 ### Deploying Smart Filters
