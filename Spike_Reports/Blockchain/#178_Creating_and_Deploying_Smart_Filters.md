@@ -47,7 +47,7 @@ To enable Smart Filters on data streams, Stream filters can be used to define ru
 
 ### Deploying Smart Filters
 
-To deploy transaction filters;
+To deploy transaction filters using multichain-cli;
 
 1. Create a transaction filter by entering the command: <br />
 ```create txfilter [filter-name] '{}' '[javascriptcode]'```
@@ -62,7 +62,7 @@ To deploy transaction filters;
 4. Approving it for deployment using admin address:<br />
 ```approvefrom [admin-address] [filter-name] true``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false".
 
-To deploy stream filters;
+To deploy stream filters using multichain-cli;
 
 1. Create a stream filter by entering the command:<br />
 ```create streamfilter [filter-name] '{}' '[javascriptcode]'```
