@@ -33,6 +33,7 @@ Paul Sarda
         - NodePort will just assign a random Port for the workload which is shared between all the containers.  
         - Cluster IP: Allows the workload to only be accessed within the cluster. 
         - The others: TBD.
+        - **NOTE:** If you cannot access the port first ssh into the node it is running on and try to access it from their, If it works then you need to open the nectar port. How to do that can be found [here](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23180_Opening_port_nectar)
     - Volumes: These are too wacky for the scope of the spike report.  
     - The other options are very self explanatory.
 7. Press Launch
