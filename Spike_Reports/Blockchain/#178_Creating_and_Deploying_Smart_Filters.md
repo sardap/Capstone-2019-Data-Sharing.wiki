@@ -60,7 +60,7 @@ To deploy transaction filters using multichain-cli;
 ```listtxfilters```
 
 4. Approving it for deployment using admin address:<br />
-```approvefrom [admin-address] [filter-name] true``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false".
+```approvefrom [admin-address] [filter-name] true``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false").
 
 To deploy stream filters using multichain-cli;
 
@@ -73,4 +73,4 @@ To deploy stream filters using multichain-cli;
 ```liststreamfilters```
 
 4. Approving it for deployment using admin address:<br />
-```approvefrom [admin-address] [filter-name] '{"for":"[stream-name]","approve":true}'``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false".
+```approvefrom [admin-address] [filter-name] '{"for":"[stream-name]","approve":true}'``` (Note if a filter needs to be disabled, run this command but replacing "true" with "false").
