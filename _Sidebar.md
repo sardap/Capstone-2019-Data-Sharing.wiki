@@ -25,6 +25,8 @@
 * **Nectar**
   * [Nectar Setup Guide](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2377_nectar_setup_guide)
   * [Nectar public IP](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23139_nectar_cli_and_public_ip)
+  * [Nectar Opening Ports and Security Groups](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23180_Opening_port_nectar)
+
 
 * **ASP.NET**
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
