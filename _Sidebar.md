@@ -16,6 +16,7 @@
   * [Wearable devices report](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2365_spike_wearable_devices_report) 
   * [Third-party libraries/software used](https://docs.google.com/spreadsheets/d/1JBfES5GyR0PX2k0xXWG1XyFLgJ7_VYJK9HWqUOIve1s/edit?usp=sharing)
   * [Docker Orchestration investigation and Docker Compose](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2380_docker_compose)
+  * [Pushing images to docker hub (External Link)](https://ropenscilabs.github.io/r-docker-tutorial/04-Dockerhub.html)
 
 * **REST**
   * [REST API error best practice](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23100_REST_API_error_best_practice)
