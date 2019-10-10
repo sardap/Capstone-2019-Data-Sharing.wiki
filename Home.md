@@ -26,5 +26,3 @@ Example: `git commit -m "Fixes #ISSUE_NUMBER"`
 5. on the project board for the sprint you should see the pull request in the needs review section.
 
 6. Wait or annoy someone until the pull request is reviewed and merge the branch or resolve any issues they have found.
-
-### Addressing a Issue
