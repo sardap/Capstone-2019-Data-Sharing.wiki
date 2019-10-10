@@ -28,7 +28,7 @@
 
 ### Installing Multichain on nectar instance
 1. Connect to your nectar node
-2. Copy this bash script **LINK HEREAFTER MERGE REQUEST APPROVED** onto the server
+2. Copy the bash script located in the repo ```src/blockchain_nodes/InstallMulitchain.sh``` onto the server
 3. Run script
 
 ### Creating / Starting a Multichain network
