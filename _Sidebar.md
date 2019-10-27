@@ -31,7 +31,8 @@
 * **Rancher**
   * [Deploy App on rancher](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23174_deploying_app_on_rancher)
   * [Rancher domain pointing](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%23184_rancher_domain_pointing_workload)
-
+  * [Adding an SSL Certificate to a deployment](https://rancher.com/docs/rancher/v2.x/en/k8s-in-rancher/certificates/)
+  
 * **ASP.NET**
   * [Secure user registration](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2363-secure-user-registration)
   * [User registration (Identity) with ASP.NET Core](https://github.com/sardap/Capstone-2019-Data-Sharing/wiki/%2352-User-registration-with-ASP.NEP-Core)
